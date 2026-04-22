@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>简单倒计时器</title>
+    <link rel="stylesheet" href="countdown.css">
+</head>
+<body>
+    <div class="container">
+        <h1>倒计时器</h1>
+        <div class="countdown">
+            <div class="time-unit">
+                <span id="days">00</span>
+                <span class="label">天</span>
+            </div>
+            <div class="time-unit">
+                <span id="hours">00</span>
+                <span class="label">时</span>
+            </div>
+            <div class="time-unit">
+                <span id="minutes">00</span>
+                <span class="label">分</span>
+            </div>
+            <div class="time-unit">
+                <span id="seconds">00</span>
+                <span class="label">秒</span>
+            </div>
+        </div>
+        <div class="controls">
+            <input type="datetime-local" id="targetDate" value="2026-12-31T23:59:59">
+            <button id="startBtn">开始倒计时</button>
+            <button id="resetBtn">重置</button>
+        </div>
+        <div id="message"></div>
+    </div>
+    <script src="countdown.js"></script>
+</body>
+</html>

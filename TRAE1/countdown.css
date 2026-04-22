@@ -1,0 +1,149 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    background-color: #0f0f23;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #e0e0e0;
+}
+
+/* 容器样式 */
+.container {
+    background-color: #1a1a2e;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    text-align: center;
+    max-width: 500px;
+    width: 100%;
+}
+
+/* 标题样式 */
+h1 {
+    color: #e0e0e0;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    font-weight: 300;
+}
+
+/* 倒计时样式 */
+.countdown {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 30px;
+}
+
+.time-unit {
+    background-color: #16213e;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3);
+    min-width: 80px;
+}
+
+.time-unit span {
+    display: block;
+}
+
+#days, #hours, #minutes, #seconds {
+    font-size: 2rem;
+    font-weight: 300;
+    color: #00d9ff;
+}
+
+.label {
+    font-size: 0.8rem;
+    color: #8892b0;
+    margin-top: 5px;
+}
+
+/* 控制按钮样式 */
+.controls {
+    margin-bottom: 20px;
+}
+
+input[type="datetime-local"] {
+    padding: 10px;
+    border: 1px solid #3d5a80;
+    border-radius: 5px;
+    font-size: 1rem;
+    margin-right: 10px;
+    margin-bottom: 10px;
+    background-color: #16213e;
+    color: #e0e0e0;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin: 0 5px;
+    font-family: inherit;
+}
+
+#startBtn {
+    background-color: #3d5a80;
+    color: #e0e0e0;
+}
+
+#startBtn:hover {
+    background-color: #4a6fa5;
+}
+
+#resetBtn {
+    background-color: #4a4a6a;
+    color: #e0e0e0;
+}
+
+#resetBtn:hover {
+    background-color: #5a5a7a;
+}
+
+/* 消息样式 */
+#message {
+    margin-top: 20px;
+    font-size: 1.2rem;
+    color: #00d9ff;
+    font-weight: 300;
+}
+
+/* 响应式设计 */
+@media (max-width: 480px) {
+    .container {
+        padding: 20px;
+    }
+
+    h1 {
+        font-size: 1.5rem;
+    }
+
+    .time-unit {
+        padding: 15px;
+        min-width: 60px;
+    }
+
+    #days, #hours, #minutes, #seconds {
+        font-size: 1.5rem;
+    }
+
+    input[type="datetime-local"] {
+        width: 100%;
+        margin-right: 0;
+    }
+
+    button {
+        width: 45%;
+        margin: 5px 2.5%;
+    }
+}
